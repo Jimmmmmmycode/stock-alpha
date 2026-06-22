@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  stock-alpha-api:
+    build: .
+    container_name: stock-alpha-api
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    restart: unless-stopped

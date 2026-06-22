@@ -1,0 +1,1 @@
+# Stock Alpha application package.
